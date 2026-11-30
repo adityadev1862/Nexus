@@ -1,0 +1,17 @@
+[project]
+name = "nexus-ai"
+version = "0.0.1"
+description = "NEXUS intelligence layer"
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest", "ruff", "mypy"]
+
+[tool.pytest.ini_options]
+pythonpath = ["python"]
+testpaths = ["tests"]
+
+[tool.mypy]
+strict = true
+files = ["python"]
