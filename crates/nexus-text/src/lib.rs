@@ -8,6 +8,6 @@ mod tests {
 
     #[test]
     fn it_returns_nexus() {
-        assert_eq!(name(), "nexus-broken");
+        assert_eq!(name(), "nexus");
     }
 }
